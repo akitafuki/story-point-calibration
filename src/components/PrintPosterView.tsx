@@ -17,8 +17,8 @@ export const PrintPosterView: React.FC<PrintPosterViewProps> = ({ session }) => 
       <div className="mb-6 border-b-2 border-slate-900 pb-4">
         <h1 className="text-2xl font-bold">{session.name}</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Team Sizing Baseline &amp; Kanban Right-Sizing Reference · Generated{' '}
-          {new Date().toLocaleDateString()} · {placed.length} calibrated issues
+          Team Sizing Baseline &amp; Kanban Right-Sizing Reference · Updated{' '}
+          {new Date(session.updatedAt).toLocaleDateString()} · {placed.length} calibrated issues
         </p>
       </div>
 
